@@ -1,0 +1,11 @@
+# Среда и кеш
+.venv/
+__pycache__/
+.idea/
+
+# База данни
+chroma_db/
+
+# Временни файлове
+temp_files/
+*.pdf
